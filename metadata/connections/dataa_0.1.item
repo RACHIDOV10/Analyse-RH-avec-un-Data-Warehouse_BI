@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_c9CzUNtxEfCX2tUyMsmW-w" name="dataa" id="_Vr1PgNtxEfCX2tUyMsmW-w" label="dataa" dataPackage="_dCU78NtxEfCX2tUyMsmW-w" DatabaseType="Microsoft SQL Server" DriverClass="net.sourceforge.jtds.jdbc.Driver" URL="jdbc:jtds:sqlserver://localhost:1433/databaseRH;" dbVersionString="JTDS" Port="1433" Username="talend_user" Password="2RB15S+ZeXFuGno0jnlWJQ==" ServerName="localhost" DatasourceName="" FileFieldName="" SID="databaseRH" SqlSynthax="Syntaxe SQL" DbmsId="id_MSSQL" ProductId="SQL_SERVER" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="">
+    <taggedValue xmi:id="_c9CzUdtxEfCX2tUyMsmW-w" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_c9PAkNtxEfCX2tUyMsmW-w" tag="package filter" value=""/>
+    <taggedValue xmi:id="_c9PAkdtxEfCX2tUyMsmW-w" tag="Status" value=""/>
+    <taggedValue xmi:id="_c9PAkttxEfCX2tUyMsmW-w" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_c9PAk9txEfCX2tUyMsmW-w" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_c9PAlNtxEfCX2tUyMsmW-w" tag="Description" value=""/>
+    <taggedValue xmi:id="_c9PAldtxEfCX2tUyMsmW-w" tag="Author" value=""/>
+    <taggedValue xmi:id="_c9PAlttxEfCX2tUyMsmW-w" tag="otherParameter"/>
+    <taggedValue xmi:id="_c-5NcNtxEfCX2tUyMsmW-w" tag="DB ProductName" value="Microsoft SQL Server"/>
+    <taggedValue xmi:id="_c-5NcdtxEfCX2tUyMsmW-w" tag="DB ProductVersion" value="16.00.1000"/>
+    <taggedValue xmi:id="_c-5NcttxEfCX2tUyMsmW-w" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_c9CzUttxEfCX2tUyMsmW-w" key="CONN_PARA_KEY_USERNAME" value="talend_user"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_dCU78NtxEfCX2tUyMsmW-w" name="databaseRH" dataManager="_c9CzUNtxEfCX2tUyMsmW-w">
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU78dtxEfCX2tUyMsmW-w" name="db_accessadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU78ttxEfCX2tUyMsmW-w" name="db_backupoperator"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU789txEfCX2tUyMsmW-w" name="db_datareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU79NtxEfCX2tUyMsmW-w" name="db_datawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU79dtxEfCX2tUyMsmW-w" name="db_ddladmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU79ttxEfCX2tUyMsmW-w" name="db_denydatareader"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU799txEfCX2tUyMsmW-w" name="db_denydatawriter"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7-NtxEfCX2tUyMsmW-w" name="db_owner"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7-dtxEfCX2tUyMsmW-w" name="db_securityadmin"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7-ttxEfCX2tUyMsmW-w" name="dbo"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7-9txEfCX2tUyMsmW-w" name="guest"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7_NtxEfCX2tUyMsmW-w" name="INFORMATION_SCHEMA"/>
+    <ownedElement xsi:type="orgomg.cwm.resource.relational:Schema" xmi:id="_dCU7_dtxEfCX2tUyMsmW-w" name="sys"/>
+  </orgomg.cwm.resource.relational:Catalog>
+</xmi:XMI>

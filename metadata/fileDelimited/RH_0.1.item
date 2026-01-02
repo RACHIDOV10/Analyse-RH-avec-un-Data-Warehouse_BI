@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_LeP2UNpiEfCMB5Tex5PZxw" name="RH" dataPackage="_LeP2UdpiEfCMB5Tex5PZxw" Server="Localhost 127.0.0.1" FilePath="C:/Users/Admin/Desktop/RH_performance.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_LeP2UdpiEfCMB5Tex5PZxw" name="default" dataManager="_LeP2UNpiEfCMB5Tex5PZxw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_LeP2UtpiEfCMB5Tex5PZxw" id="_mkqU4NpgEfCMB5Tex5PZxw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_LeP2U9piEfCMB5Tex5PZxw" label="IdEmploye" length="1" talendType="id_Integer" key="true" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_LeP2VNpiEfCMB5Tex5PZxw" label="Date" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_LeP2VdpiEfCMB5Tex5PZxw" label="TauxOccupation" length="5" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_LeP2VtpiEfCMB5Tex5PZxw" label="PrimePerformance" length="7" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_LeP2V9piEfCMB5Tex5PZxw" label="JoursAbsence" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
